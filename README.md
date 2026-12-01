@@ -17,7 +17,7 @@ ajta@archlinux:~$ sudo cat /etc/profile.d/about_me.sh
 [![Status](https://img.shields.io/badge/Status-Open_to_Jr_%2F_Est%C3%A1gio-0d0b14?style=for-the-badge&logo=linux&logoColor=ec4899&labelColor=09090b&color=ec4899)](mailto:alexandrecassiodesouzajunior@gmail.com)
 [![Arch Linux](https://img.shields.io/badge/OS-Arch_Linux_(Hyprland_%2F_KDE)-0d0b14?style=for-the-badge&logo=archlinux&logoColor=a855f7&labelColor=09090b&color=a855f7)](#neofetch--stats)
 [![UNEMAT](https://img.shields.io/badge/UNEMAT-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o_(07%2F2029)-0d0b14?style=for-the-badge&logo=gnubash&logoColor=ec4899&labelColor=09090b&color=a855f7)](#whoami)
-[![Twitch](https://img.shields.io/badge/Twitch-Ajta_(Code_%26_Games)-0d0b14?style=for-the-badge&logo=twitch&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://twitch.tv/Ajta)
+[![Twitch](https://img.shields.io/badge/Twitch-ajta__17_(Code_%26_Games)-0d0b14?style=for-the-badge&logo=twitch&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://www.twitch.tv/ajta_17)
 
 </div>
 
@@ -41,7 +41,7 @@ ajta@archlinux:~$ whoami --json
   "research_extension": "Bolsista de Iniciação Tecnológica no LEIA (Laboratório de Eletrônica Instrumental e Automação - UNEMAT) — recuperação, manutenção e montagem/desmontagem de computadores e eletrônicos contra descarte irregular",
   "leadership": "Co-fundador e Diretor de Projetos na LOOP tech jr (Empresa Júnior de tecnologia da UNEMAT Rondonópolis)",
   "focus": ["Aplicações Web", "Sistemas Distribuídos", "Design Systems", "Automação", "Hardware/IoT"],
-  "live_coding": "twitch.tv/Ajta (lives de código e games)"
+  "live_coding": "https://www.twitch.tv/ajta_17 (lives de código e games)"
 }
 ```
 
@@ -141,7 +141,7 @@ PING ajta (Rondonópolis-MT): 56 data bytes
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-alexandrejunior.com.br-0d0b14?style=for-the-badge&logo=vercel&logoColor=ec4899&labelColor=09090b&color=a855f7)](https://alexandrejunior.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alexandre--c--souza--jr-0d0b14?style=for-the-badge&logo=linkedin&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://linkedin.com/in/alexandre-c-souza-jr)
 [![E-mail](https://img.shields.io/badge/E--mail-alexandrecassiodesouzajunior%40gmail.com-0d0b14?style=for-the-badge&logo=gmail&logoColor=ec4899&labelColor=09090b&color=a855f7)](mailto:alexandrecassiodesouzajunior@gmail.com)
-[![Twitch](https://img.shields.io/badge/Twitch-Ajta_(Code_%26_Games)-0d0b14?style=for-the-badge&logo=twitch&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://twitch.tv/Ajta)
+[![Twitch](https://img.shields.io/badge/Twitch-ajta__17_(Code_%26_Games)-0d0b14?style=for-the-badge&logo=twitch&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://www.twitch.tv/ajta_17)
 
 <br />
 
