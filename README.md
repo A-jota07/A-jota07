@@ -1,124 +1,150 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Alexandre Junior — Full-Stack Developer & AI Engineer" width="100%" />
-
-<br /><br />
-
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-alexandrejunior.com.br-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8)](https://alexandrejunior.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alexandre--c--souza--jr-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://linkedin.com/in/alexandre-c-souza-jr)
-[![X](https://img.shields.io/badge/X-@A__Junior15-0f172a?style=for-the-badge&logo=x&logoColor=a78bfa)](https://x.com/A_Junior15)
-[![E-mail](https://img.shields.io/badge/E--mail-Contato_Direto-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:alexandrecassiodesouzajunior@gmail.com)
+<img src="./assets/banner.svg" alt="Ajta — Alexandre Junior | Terminal Arch Linux" width="100%" />
 
 </div>
 
----
-
-## `whoami` — Sobre Mim
-
-Sou **Alexandre Cássio de Souza Junior** (`@A-jota07`), desenvolvedor de **Rondonópolis - MT** e acadêmico de **Ciência da Computação na UNEMAT**.
-
-Atuo de ponta a ponta entre **Front-End**, **Back-End**, **Full-Stack** e **AI Engineering**. Gosto de construir software que resolve problemas reais de ponta a ponta — desde interfaces reativas e responsivas até APIs resilientes, utilitários nativos para Linux/hardware e sistemas com Inteligência Artificial aplicada.
-
-```ts
-export const engineer = {
-  nome: 'Alexandre Cássio de Souza Junior',
-  handle: '@A-jota07',
-  atuacao: ['Front-End Developer', 'Back-End Developer', 'Full-Stack Developer', 'AI Engineer'],
-  faculdade: 'Bacharelado em Ciência da Computação — UNEMAT (em andamento)',
-  localizacao: 'Rondonópolis - MT, Brasil',
-  disponibilidade: 'Aberto a oportunidades e projetos desafiadores',
-} as const
+```bash
+ajta@archlinux:~$ sudo cat /etc/profile.d/about_me.sh
+[sudo] password for ajta: ************
+> Identidade: Alexandre Cássio de Souza Junior (Ajta / @A-jota07)
+> Local: Rondonópolis, MT - Brasil
+> Status: Disponível para projetos, estágios e oportunidades Jr (2-3 anos de prática | +20 projetos)
 ```
 
----
-
-## O que mais curto em Tech
-
-- **Engenharia Full-Stack ponta a ponta:** sair do esquema de banco de dados e arquitetura de API até interfaces rápidas, acessíveis e com design system bem acabado em produção.
-- **Inteligência Artificial Aplicada & LLMs:** integração prática da **Google Gemini API** e modelos LLM em fluxos úteis — como diagnósticos automatizados de hardware, análise de dados e automações assistidas por IA.
-- **Sistemas de Baixo Nível, Hardware & Linux:** programar perto do metal com **C + GTK3** (protocolos USB/HID e `udev` para periféricos) e **Rust** (leitura de sensores `hwmon`, controle térmico/RGB e ferramentas desktop leves).
-- **Arquitetura Resiliente & Performance:** desenhar backends em **Go** e **Node.js** com Circuit-Breaker, cache em múltiplas camadas, autenticação JWT, validação estrita com Zod e zero bloat.
-
----
-
-## Formação Acadêmica (Faculdade)
-
-| Curso | Instituição | Status | Local |
-| :--- | :--- | :--- | :--- |
-| **Bacharelado em Ciência da Computação** | **UNEMAT** — Universidade do Estado de Mato Grosso | Em andamento | Rondonópolis - MT |
-
-**Base acadêmica & interesses principais:**
-Estruturas de Dados · Complexidade de Algoritmos · Teoria dos Grafos · Engenharia de Software · Bancos de Dados (SQL & NoSQL) · Arquitetura de Sistemas e Redes.
-
----
-
-## Linguagens que entendo e desenvolvo
-
-### Uso Principal (Produção & Projetos)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB)
-![Go](https://img.shields.io/badge/Go-0f172a?style=flat-square&logo=go&logoColor=00ADD8)
-![SQL](https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1)
-
-### Sistemas, Baixo Nível & Base Acadêmica
-
-![C](https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=A8B9CC)
-![Rust](https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=CE422B)
-![Java](https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![Bash](https://img.shields.io/badge/Bash%20%2F%20Shell-0f172a?style=flat-square&logo=gnubash&logoColor=4EAA25)
-![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=1572B6)
-
----
-
-## Minha Stack & Ferramentas
-
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Front-End & UI** | ![React](https://img.shields.io/badge/React_19-0f172a?style=flat-square&logo=react&logoColor=61DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-0f172a?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Vite](https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0f172a?style=flat-square&logo=framer&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-0f172a?style=flat-square&logo=leaflet&logoColor=199900) |
-| **Back-End & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=white) ![Go](https://img.shields.io/badge/Go_net%2Fhttp-0f172a?style=flat-square&logo=go&logoColor=00ADD8) ![Django](https://img.shields.io/badge/Django-0f172a?style=flat-square&logo=django&logoColor=092E20) ![JWT](https://img.shields.io/badge/JWT-0f172a?style=flat-square&logo=jsonwebtokens&logoColor=d63aff) ![Zod](https://img.shields.io/badge/Zod-0f172a?style=flat-square&logo=zod&logoColor=3E67B1) |
-| **IA & Bancos de Dados** | ![Google Gemini](https://img.shields.io/badge/Google_Gemini_API-0f172a?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=47A248) ![Redis](https://img.shields.io/badge/Redis_%2F_Upstash-0f172a?style=flat-square&logo=redis&logoColor=DC382D) ![SQLite](https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=003B57) ![Supabase](https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=3FCF8E) |
-| **Sistemas, Linux & Cloud** | ![Linux](https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=FCC624) ![GTK](https://img.shields.io/badge/GTK3-0f172a?style=flat-square&logo=gtk&logoColor=7FE719) ![Docker](https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=F05032) ![Vercel](https://img.shields.io/badge/Vercel-0f172a?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-0f172a?style=flat-square&logo=render&logoColor=46E3B7) |
-
----
-
-## Projetos em Destaque
-
-| Projeto | O que faz | Stack Principal | Links |
-| :--- | :--- | :--- | :--- |
-| **Rapid Screening** | Rastreamento multi-transportadoras com detecção via Regex, Circuit-Breaker, cache L1/Edge/Redis, webhooks e mapa GPS até o CDD mais próximo. | `Go` · `React` · `TypeScript` · `Leaflet` · `Redis` | [Código](https://github.com/A-jota07/rapid-screening) · [Live](https://rapid-screening.vercel.app) |
-| **Portfólio IDE & CMS** | Portfólio pessoal com estética Terminal/IDE, design system em OKLCH, Command Palette (`Ctrl+K`), i18n PT/EN e painel admin com editor Markdown. | `React 19` · `TypeScript` · `Tailwind v4` · `Express` · `Supabase` | [Código](https://github.com/A-jota07/portfolio) · [Live](https://alexandrejunior.com.br) |
-| **HD Control Studio** | Diagnóstico S.M.A.R.T., testes de superfície I/O, inventário e provisionamento de discos (Linux/Windows) com laudos técnicos gerados via Google Gemini AI. | `Python` · `Gemini AI` · `GTK3` · `SQLite` · `smartctl` | [Código](https://github.com/A-jota07/hd-control) |
-| **MCHOSE Control (Linux)** | Utilitário nativo e minimalista em C para controle direto via USB/HID do mouse gamer MCHOSE A7 V2 Ultra (PAW3950 / até 8000 Hz) no Linux. | `C` · `GTK3` · `USB/HID` · `udev` · `Linux` | [Código](https://github.com/A-jota07/mchose-a7-linux) |
-| **Knowledge Master** | Plataforma Full-Stack de base de conhecimento com árvore hierárquica de categorias, autenticação Passport/JWT e persistência poliglota. | `Vue.js` · `Node.js` · `Express` · `PostgreSQL` · `MongoDB` | [Código](https://github.com/A-jota07/knowledge-master) |
-| **Chronos Pomodoro** | Timer de produtividade com ciclos configuráveis, estado previsível e interface minimalista focada em concentração. | `React` · `TypeScript` · `Vite` · `Vercel` | [Código](https://github.com/A-jota07/chronos-pomodoro) · [Live](https://chronos-pomodoro-tawny.vercel.app) |
-
----
-
-## Explorando & Evoluindo Agora
-
-- **AI Engineering & Agentes LLM:** pipelines estruturados com Google Gemini / OpenAI, arquiteturas RAG, avaliação e automação técnica.
-- **Go Serverless & Sistemas Distribuídos:** concorrência em Go, edge caching, circuit-breakers e resiliência em APIs multi-provedor.
-- **Sistemas em C, Rust & Arquitetura:** gerenciamento de memória, programação de baixo nível no Linux, fundamentos em Java e padrões de projeto.
-
----
-
-## Estatísticas no GitHub
-
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=A-jota07&show_icons=true&hide_border=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=a78bfa&text_color=c9d1d9&locale=pt-br" alt="GitHub Stats de Alexandre Junior" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-jota07&layout=compact&hide_border=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas por Alexandre Junior" />
+[![Status](https://img.shields.io/badge/Status-Open_to_Jr_%2F_Est%C3%A1gio-0d0b14?style=for-the-badge&logo=linux&logoColor=ec4899&labelColor=09090b&color=ec4899)](mailto:alexandrecassiodesouzajunior@gmail.com)
+[![Arch Linux](https://img.shields.io/badge/OS-Arch_Linux_(Hyprland_%2F_KDE)-0d0b14?style=for-the-badge&logo=archlinux&logoColor=a855f7&labelColor=09090b&color=a855f7)](#neofetch--stats)
+[![UNEMAT](https://img.shields.io/badge/UNEMAT-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o_(07%2F2029)-0d0b14?style=for-the-badge&logo=gnubash&logoColor=ec4899&labelColor=09090b&color=a855f7)](#whoami)
+[![Twitch](https://img.shields.io/badge/Twitch-Ajta_(Code_%26_Games)-0d0b14?style=for-the-badge&logo=twitch&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://twitch.tv/Ajta)
 
 </div>
 
 ---
 
+## `whoami`
+
+```bash
+ajta@archlinux:~$ whoami --json
+```
+
+```json
+{
+  "name": "Alexandre Cássio de Souza Junior (Junior / Jr)",
+  "handle": "Ajta (@A-jota07)",
+  "role": "Desenvolvedor Full Stack Junior & Estudante de Ciência da Computação",
+  "location": "Rondonópolis, MT - Brasil",
+  "experience": "2 a 3 anos de prática em código | +20 projetos desenvolvidos",
+  "status": "Disponível para projetos, estágios e oportunidades na área Jr",
+  "education": "Bacharelado em Ciência da Computação — UNEMAT Rondonópolis (Previsão: Julho/2029)",
+  "research_extension": "Bolsista de Iniciação Tecnológica no LEIA (Laboratório de Eletrônica Instrumental e Automação - UNEMAT) — recuperação, manutenção e montagem/desmontagem de computadores e eletrônicos contra descarte irregular",
+  "leadership": "Co-fundador e Diretor de Projetos na LOOP tech jr (Empresa Júnior de tecnologia da UNEMAT Rondonópolis)",
+  "focus": ["Aplicações Web", "Sistemas Distribuídos", "Design Systems", "Automação", "Hardware/IoT"],
+  "live_coding": "twitch.tv/Ajta (lives de código e games)"
+}
+```
+
+- **Acadêmico & Pesquisa:** Graduando em **Ciência da Computação na UNEMAT** (Julho/2029) e bolsista de Iniciação Tecnológica no **LEIA**, recuperando hardware e eletrônicos para evitar descarte irregular.
+- **Liderança & Produto:** Co-fundador e **Diretor de Projetos na LOOP tech jr** (Empresa Júnior de tecnologia da UNEMAT Rondonópolis).
+- **Chão de código:** 2 a 3 anos construindo aplicações Web, sistemas distribuídos, automações e protótipos de hardware/IoT no **Arch Linux**.
+
+---
+
+## `ls ./skills`
+
+```bash
+ajta@archlinux:~$ ls -la ./skills
+drwxr-xr-x  domains/        # Aplicações Web, Sistemas Distribuídos, Design Systems, Automação, Hardware/IoT
+drwxr-xr-x  languages/      # TypeScript, JavaScript, Python, C, SQL
+drwxr-xr-x  frontend/       # React, Next.js, Vite, Tailwind CSS
+drwxr-xr-x  backend-data/   # Node.js, PostgreSQL, Supabase
+drwxr-xr-x  env-tools/      # Arch Linux (KDE Plasma & Hyprland), Kitty, Git, gh, VS Code, Wireshark, Burp Suite, Arduino/ESP32
+```
+
+| Diretório | Stack & Ferramentas |
+| :--- | :--- |
+| **`domains/`** | ![Web Apps](https://img.shields.io/badge/Aplica%C3%A7%C3%B5es_Web-0d0b14?style=flat-square&color=a855f7) ![Sistemas Distribuídos](https://img.shields.io/badge/Sistemas_Distribu%C3%ADdos-0d0b14?style=flat-square&color=ec4899) ![Design Systems](https://img.shields.io/badge/Design_Systems-0d0b14?style=flat-square&color=a855f7) ![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o-0d0b14?style=flat-square&color=ec4899) ![Hardware/IoT](https://img.shields.io/badge/Hardware_%2F_IoT-0d0b14?style=flat-square&color=a855f7) |
+| **`languages/`** | ![TypeScript](https://img.shields.io/badge/TypeScript-0d0b14?style=flat-square&logo=typescript&logoColor=a855f7) ![JavaScript](https://img.shields.io/badge/JavaScript-0d0b14?style=flat-square&logo=javascript&logoColor=ec4899) ![Python](https://img.shields.io/badge/Python-0d0b14?style=flat-square&logo=python&logoColor=a855f7) ![C](https://img.shields.io/badge/C-0d0b14?style=flat-square&logo=c&logoColor=ec4899) ![SQL](https://img.shields.io/badge/SQL-0d0b14?style=flat-square&logo=postgresql&logoColor=a855f7) |
+| **`frontend/`** | ![React](https://img.shields.io/badge/React-0d0b14?style=flat-square&logo=react&logoColor=ec4899) ![Next.js](https://img.shields.io/badge/Next.js-0d0b14?style=flat-square&logo=nextdotjs&logoColor=a855f7) ![Vite](https://img.shields.io/badge/Vite-0d0b14?style=flat-square&logo=vite&logoColor=ec4899) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d0b14?style=flat-square&logo=tailwindcss&logoColor=a855f7) |
+| **`backend-data/`** | ![Node.js](https://img.shields.io/badge/Node.js-0d0b14?style=flat-square&logo=nodedotjs&logoColor=a855f7) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0b14?style=flat-square&logo=postgresql&logoColor=ec4899) ![Supabase](https://img.shields.io/badge/Supabase-0d0b14?style=flat-square&logo=supabase&logoColor=a855f7) |
+| **`env-tools/`** | ![Arch Linux](https://img.shields.io/badge/Arch_Linux-0d0b14?style=flat-square&logo=archlinux&logoColor=a855f7) ![KDE](https://img.shields.io/badge/KDE_Plasma-0d0b14?style=flat-square&logo=kde&logoColor=ec4899) ![Hyprland](https://img.shields.io/badge/Hyprland-0d0b14?style=flat-square&logo=hyprland&logoColor=a855f7) ![Kitty](https://img.shields.io/badge/Kitty-0d0b14?style=flat-square&logo=gnubash&logoColor=ec4899) ![Git](https://img.shields.io/badge/Git-0d0b14?style=flat-square&logo=git&logoColor=a855f7) ![GitHub CLI](https://img.shields.io/badge/GitHub_CLI-0d0b14?style=flat-square&logo=github&logoColor=ec4899) ![VS Code](https://img.shields.io/badge/VS_Code-0d0b14?style=flat-square&logo=visualstudiocode&logoColor=a855f7) ![Wireshark](https://img.shields.io/badge/Wireshark-0d0b14?style=flat-square&logo=wireshark&logoColor=ec4899) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-0d0b14?style=flat-square&logo=burpsuite&logoColor=a855f7) ![Arduino](https://img.shields.io/badge/Arduino-0d0b14?style=flat-square&logo=arduino&logoColor=ec4899) ![ESP32](https://img.shields.io/badge/ESP32-0d0b14?style=flat-square&logo=espressif&logoColor=a855f7) |
+
+---
+
+## `git log --featured`
+
+```bash
+ajta@archlinux:~/projects$ git log --oneline --graph --decorate --featured
+* 9f3c1a2 (HEAD -> main, tag: v4.0) feat(portfolio): SPA React 19 + Vite 6 + Tailwind v4 + Supabase Realtime
+* 7b1e4d0 (feat/job-bot)           feat(ide-bot): monitor de vagas estágio/Jr e currículo dinâmico
+* 4a8d2c1 (prod/vercel)            feat(chronos): timer de produtividade e gestão de foco
+* 2c6f9b4 (scripts/iot)            feat(auto): organizador.py, macros com IA e protótipos ESP32/Arduino
+```
+
+| Commit / Projeto | Descrição & Arquitetura | Stack | Acesso |
+| :--- | :--- | :--- | :--- |
+| **Portfólio Pessoal** (`A-jota07/portfolio`) | SPA construída com React 19, Vite 6, Tailwind CSS v4, Node.js e Supabase com painel administrativo e updates em tempo real. | `React 19` · `Vite 6` · `Tailwind v4` · `Node.js` · `Supabase` | [Repositório](https://github.com/A-jota07/portfolio) · [Live](https://alexandrejunior.com.br) |
+| **Job Search & Resume Bot** | Bot automatizado integrado à IDE para monitoramento de vagas (estágio/Jr) e adaptação dinâmica de currículos. | `Automação` · `IDE Integration` · `CLI` | `Workflow Interno / IDE` |
+| **Chronos Pomodoro** | Aplicação web de gestão de tempo e produtividade com ciclos configuráveis e interface minimalista. | `React` · `TypeScript` · `Vite` · `Vercel` | [Repositório](https://github.com/A-jota07/chronos-pomodoro) · [Live](https://chronos-pomodoro-tawny.vercel.app) |
+| **Automação & Scripts** | `organizador.py` (organizador automático de arquivos), macros inteligentes com IA e protótipos de automação com ESP32/Arduino. | `Python` · `IA Macros` · `C` · `ESP32` · `Arduino` | [`organizador.py`](https://github.com/A-jota07/Folder-Organizer) |
+
+---
+
+## `neofetch` & `stats`
+
+```text
+ajta@archlinux:~$ neofetch
+
+                   -`                    ajta@archlinux
+                  .o+`                   --------------
+                 `ooo/                   OS: Arch Linux x86_64
+                `+oooo:                  DE/WM: KDE Plasma & Hyprland
+               `+oooooo:                 Terminal: Kitty
+               -+oooooo+:                Editor: VS Code
+             `/:-:++oooo+:               Grad: Ciência da Computação @ UNEMAT (07/2029)
+            `/++++/+++++++:              Lab: LEIA (Iniciação Tecnológica)
+           `/++++++++++++++:             EJ: LOOP tech jr (Co-fundador & Dir. de Projetos)
+          `/+++ooooooooooooo/`           Exp: 2 a 3 anos | +20 projetos
+         ./ooosssso++osssssso+`          Security/Net: Wireshark · Burp Suite
+        .oossssso-````/ossssss+`         Hardware/IoT: Arduino · ESP32
+       -osssssso.      :ssssssso.        Theme: Cyberpunk Dark
+      :osssssss/        osssso+++.       Colors: #a855f7 (Purple) | #ec4899 (Magenta)
+     /ossssssss/        +ssssooo/-
+   `/ossssso+/:-        -:/+osssso+-
+  `+sso+:-`                 `.-/+oso:
+ `++:.                           `-/+/
+ .`                                 `/
+```
+
 <div align="center">
 
-Curtiu algum projeto ou quer trocar uma ideia sobre código, arquitetura, IA ou Linux?  
-**[alexandrejunior.com.br](https://alexandrejunior.com.br)** · **[LinkedIn](https://linkedin.com/in/alexandre-c-souza-jr)** · **[alexandrecassiodesouzajunior@gmail.com](mailto:alexandrecassiodesouzajunior@gmail.com)**
+<img width="49%" src="./assets/github-stats.svg" alt="GitHub Stats de Ajta (A-jota07)" />
+<img width="49%" src="./assets/top-langs.svg" alt="Linguagens mais usadas por Ajta (A-jota07)" />
+
+</div>
+
+---
+
+## `ping me`
+
+```bash
+ajta@archlinux:~$ ping -c 3 ajta
+PING ajta (Rondonópolis-MT): 56 data bytes
+64 bytes from alexandrejunior.com.br: status=available_for_work (estágio / dev jr / projetos)
+--- ajta ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss
+```
+
+<div align="center">
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-alexandrejunior.com.br-0d0b14?style=for-the-badge&logo=vercel&logoColor=ec4899&labelColor=09090b&color=a855f7)](https://alexandrejunior.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alexandre--c--souza--jr-0d0b14?style=for-the-badge&logo=linkedin&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://linkedin.com/in/alexandre-c-souza-jr)
+[![E-mail](https://img.shields.io/badge/E--mail-alexandrecassiodesouzajunior%40gmail.com-0d0b14?style=for-the-badge&logo=gmail&logoColor=ec4899&labelColor=09090b&color=a855f7)](mailto:alexandrecassiodesouzajunior@gmail.com)
+[![Twitch](https://img.shields.io/badge/Twitch-Ajta_(Code_%26_Games)-0d0b14?style=for-the-badge&logo=twitch&logoColor=a855f7&labelColor=09090b&color=ec4899)](https://twitch.tv/Ajta)
+
+<br />
+
+<sub><code>ajta@archlinux:~$ logout</code></sub>
 
 </div>
