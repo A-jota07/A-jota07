@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Alexandre Junior — Full-Stack Developer &amp; AI Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#131629" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="70%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#ddd6fe" />
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="22%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="violetGlow" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Fundo principal estilo janela IDE -->
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#bgGrad)" stroke="#30363d" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#gridPattern)" />
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#cyanGlow)" />
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#violetGlow)" />
+
+  <!-- Topbar da janela -->
+  <path d="M 2 18 Q 2 2 18 2 L 1182 2 Q 1198 2 1198 18 L 1198 42 L 2 42 Z" fill="#161b22" fill-opacity="0.92" />
+  <line x1="2" y1="42" x2="1198" y2="42" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Controles da janela -->
+  <circle cx="28" cy="22" r="6" fill="#ff5f56" />
+  <circle cx="48" cy="22" r="6" fill="#ffbd2e" />
+  <circle cx="68" cy="22" r="6" fill="#27c93f" />
+
+  <!-- Caminho do terminal na topbar -->
+  <text x="96" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    ~/github/<tspan fill="#38bdf8" font-weight="600">A-jota07</tspan>/engineer.config.ts
+  </text>
+
+  <!-- Pill de status na direita da topbar -->
+  <rect x="978" y="11" width="196" height="22" rx="11" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <circle cx="994" cy="22" r="4" fill="#22c55e" />
+  <text x="1006" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+    build: passing · main
+  </text>
+
+  <!-- Coluna esquerda: Identidade -->
+  <text x="48" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#38bdf8">
+    // olá_mundo, eu sou
+  </text>
+
+  <text x="48" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5" fill="url(#nameGrad)">
+    Alexandre Junior
+  </text>
+
+  <rect x="48" y="154" width="210" height="3" rx="1.5" fill="url(#accentLine)" />
+
+  <text x="48" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#c9d1d9">
+    Full-Stack Developer <tspan fill="#a78bfa">&amp;</tspan> AI Engineer
+  </text>
+
+  <!-- Tags informativas -->
+  <rect x="48" y="216" width="326" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="64" y="237" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#e6edf3">
+    <tspan fill="#38bdf8">&gt;</tspan> Ciência da Computação · <tspan fill="#a78bfa" font-weight="700">UNEMAT</tspan>
+  </text>
+
+  <rect x="386" y="216" width="218" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="402" y="237" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#c9d1d9">
+    <tspan fill="#38bdf8">@</tspan> Rondonópolis - MT, BR
+  </text>
+
+  <text x="48" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8b949e">
+    Front-End · Back-End · Sistemas C/Rust/Linux · IA Aplicada (Gemini/LLM)
+  </text>
+
+  <!-- Coluna direita: Card de código -->
+  <rect x="650" y="64" width="510" height="226" rx="12" fill="#0b1018" stroke="#30363d" stroke-width="1.5" />
+  <rect x="650" y="64" width="510" height="30" rx="12" fill="#161b22" />
+  <rect x="650" y="82" width="510" height="12" fill="#161b22" />
+  <line x1="650" y1="94" x2="1160" y2="94" stroke="#30363d" stroke-width="1" />
+  <text x="668" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">
+    profile.ts
+  </text>
+  <text x="1080" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#38bdf8">
+    TypeScript
+  </text>
+
+  <!-- Linhas de código -->
+  <text x="668" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    1  <tspan fill="#ff7b72">const</tspan> <tspan fill="#79c0ff">dev</tspan> <tspan fill="#c9d1d9">=</tspan> <tspan fill="#c9d1d9">{</tspan>
+  </text>
+  <text x="668" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    2    <tspan fill="#d2a8ff">handle</tspan><tspan fill="#c9d1d9">:</tspan> <tspan fill="#a5d6ff">'@A-jota07'</tspan><tspan fill="#c9d1d9">,</tspan>
+  </text>
+  <text x="668" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    3    <tspan fill="#d2a8ff">web</tspan><tspan fill="#c9d1d9">:</tspan> <tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">'TS'</tspan><tspan fill="#c9d1d9">,</tspan> <tspan fill="#a5d6ff">'React'</tspan><tspan fill="#c9d1d9">,</tspan> <tspan fill="#a5d6ff">'Node'</tspan><tspan fill="#c9d1d9">,</tspan> <tspan fill="#a5d6ff">'Go'</tspan><tspan fill="#c9d1d9">],</tspan>
+  </text>
+  <text x="668" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    4    <tspan fill="#d2a8ff">systems</tspan><tspan fill="#c9d1d9">:</tspan> <tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">'C'</tspan><tspan fill="#c9d1d9">,</tspan> <tspan fill="#a5d6ff">'Rust'</tspan><tspan fill="#c9d1d9">,</tspan> <tspan fill="#a5d6ff">'Python'</tspan><tspan fill="#c9d1d9">,</tspan> <tspan fill="#a5d6ff">'Linux'</tspan><tspan fill="#c9d1d9">],</tspan>
+  </text>
+  <text x="668" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    5    <tspan fill="#d2a8ff">ai</tspan><tspan fill="#c9d1d9">:</tspan> <tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">'Gemini API'</tspan><tspan fill="#c9d1d9">,</tspan> <tspan fill="#a5d6ff">'LLM Pipelines'</tspan><tspan fill="#c9d1d9">],</tspan>
+  </text>
+  <text x="668" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    6    <tspan fill="#d2a8ff">focus</tspan><tspan fill="#c9d1d9">:</tspan> <tspan fill="#a5d6ff">'Produto real + código limpo'</tspan>
+  </text>
+  <text x="668" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#8b949e">
+    7  <tspan fill="#c9d1d9">}</tspan>
+  </text>
+</svg>
