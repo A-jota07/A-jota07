@@ -23,7 +23,7 @@
 
   <circle cx="24" cy="62" r="3" fill="#ec4899" />
   <text x="36" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d4d4d8">Contribuições (12m):</text>
-  <text x="278" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#f8fafc">987</text>
+  <text x="278" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#f8fafc">1007</text>
   <circle cx="24" cy="82" r="3" fill="#a855f7" />
   <text x="36" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d4d4d8">Commits públicos:</text>
   <text x="278" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#f8fafc">518</text>
@@ -44,7 +44,7 @@
   <circle cx="394" cy="112" r="46" fill="#140f24" fill-opacity="0.55" stroke="#27272a" stroke-width="7" />
   <circle cx="394" cy="112" r="46" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="232 289" transform="rotate(-90 394 112)" />
   <text x="394" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="800" fill="#f8fafc">
-    987
+    1007
   </text>
   <text x="394" y="131" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#ec4899">
     CONTRIBS
