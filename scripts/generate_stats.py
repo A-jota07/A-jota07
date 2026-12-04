@@ -100,12 +100,12 @@ def build_stats_svg(user: dict) -> str:
     followers = user["followers"]["totalCount"]
 
     rows = [
-        ("Contribuições (12m)", str(total_contribs), "#ec4899"),
-        ("Commits públicos", str(public_commits), "#a855f7"),
-        ("Repositórios públicos", str(public_repos), "#ec4899"),
-        ("Estrelas recebidas", str(total_stars), "#a855f7"),
-        ("Pull Requests", str(total_prs), "#ec4899"),
-        ("Seguidores", str(followers), "#a855f7"),
+        ("Contribuições (12m)", str(total_contribs), "#1793d1"),
+        ("Commits públicos", str(public_commits), "#71717a"),
+        ("Repositórios públicos", str(public_repos), "#1793d1"),
+        ("Estrelas recebidas", str(total_stars), "#71717a"),
+        ("Pull Requests", str(total_prs), "#1793d1"),
+        ("Seguidores", str(followers), "#71717a"),
     ]
 
     row_elements = []
@@ -116,46 +116,35 @@ def build_stats_svg(user: dict) -> str:
         row_elements.append(
             f'  <circle cx="24" cy="{y - 4}" r="3" fill="{dot_color}" />\n'
             f'  <text x="36" y="{y}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" '
-            f'font-size="11.5" fill="#d4d4d8">{html.escape(label)}:</text>\n'
+            f'font-size="11.5" fill="#a1a1aa">{html.escape(label)}:</text>\n'
             f'  <text x="278" y="{y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" '
-            f'font-size="11.5" font-weight="700" fill="#f8fafc">{html.escape(value)}</text>'
+            f'font-size="11.5" font-weight="700" fill="#fafafa">{html.escape(value)}</text>'
         )
 
     rows_block = "\n".join(row_elements)
     safe_user = html.escape(USERNAME)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="GitHub Stats de {safe_user}">
-  <defs>
-    <linearGradient id="bgStats" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090b" />
-      <stop offset="100%" stop-color="#0d0b14" />
-    </linearGradient>
-    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7" />
-      <stop offset="100%" stop-color="#ec4899" />
-    </linearGradient>
-  </defs>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#09090b" stroke="#27272a" stroke-width="1" />
+  <path d="M 0.5 10.5 Q 0.5 0.5 10.5 0.5 L 484.5 0.5 Q 494.5 0.5 494.5 10.5 L 494.5 34 L 0.5 34 Z" fill="#111113" />
+  <line x1="0.5" y1="34" x2="494.5" y2="34" stroke="#27272a" stroke-width="1" />
 
-  <rect x="1.5" y="1.5" width="492" height="192" rx="12" fill="url(#bgStats)" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.5" />
-  <path d="M 1.5 13.5 Q 1.5 1.5 13.5 1.5 L 481.5 1.5 Q 493.5 1.5 493.5 13.5 L 493.5 34 L 1.5 34 Z" fill="#140f24" />
-  <line x1="1.5" y1="34" x2="493.5" y2="34" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1" />
-
-  <circle cx="18" cy="18" r="4" fill="#ec4899" />
-  <circle cx="32" cy="18" r="4" fill="#a855f7" />
-  <circle cx="46" cy="18" r="4" fill="#3f3f46" />
-  <text x="62" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ec4899">
-    gh stats // <tspan fill="#e4e4e7">@{safe_user}</tspan>
+  <circle cx="18" cy="17.5" r="3.5" fill="#3f3f46" />
+  <circle cx="31" cy="17.5" r="3.5" fill="#3f3f46" />
+  <circle cx="44" cy="17.5" r="3.5" fill="#3f3f46" />
+  <text x="60" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1793d1">
+    gh stats // <tspan fill="#fafafa">@{safe_user}</tspan>
   </text>
 
 {rows_block}
 
   <!-- Indicador circular de contribuições -->
-  <circle cx="394" cy="112" r="46" fill="#140f24" fill-opacity="0.55" stroke="#27272a" stroke-width="7" />
-  <circle cx="394" cy="112" r="46" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="232 289" transform="rotate(-90 394 112)" />
-  <text x="394" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="800" fill="#f8fafc">
+  <circle cx="394" cy="112" r="46" fill="#111113" stroke="#27272a" stroke-width="6" />
+  <circle cx="394" cy="112" r="46" fill="none" stroke="#1793d1" stroke-width="6" stroke-linecap="round" stroke-dasharray="232 289" transform="rotate(-90 394 112)" />
+  <text x="394" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#fafafa">
     {html.escape(str(total_contribs))}
   </text>
-  <text x="394" y="131" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#ec4899">
+  <text x="394" y="131" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#a1a1aa">
     CONTRIBS
   </text>
 </svg>
@@ -168,7 +157,7 @@ def build_top_langs_svg(user: dict) -> str:
     for repo in user["repositories"]["nodes"]:
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
-            color = edge["node"]["color"] or "#a855f7"
+            color = edge["node"]["color"] or "#1793d1"
             size = int(edge["size"])
             if name not in lang_totals:
                 lang_totals[name] = {"size": 0, "color": color}
@@ -213,9 +202,9 @@ def build_top_langs_svg(user: dict) -> str:
         legend_elements.append(
             f'  <circle cx="{x + 4}" cy="{y - 4}" r="4.5" fill="{color}" />\n'
             f'  <text x="{x + 16}" y="{y}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" '
-            f'font-size="11.5" font-weight="600" fill="#e4e4e7">{safe_name}</text>\n'
+            f'font-size="11.5" font-weight="600" fill="#fafafa">{safe_name}</text>\n'
             f'  <text x="{x + 210}" y="{y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" '
-            f'font-size="11.5" fill="#d8b4fe">{pct:.1f}%</text>'
+            f'font-size="11.5" fill="#a1a1aa">{pct:.1f}%</text>'
         )
 
     safe_user = html.escape(USERNAME)
@@ -224,27 +213,23 @@ def build_top_langs_svg(user: dict) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="Linguagens mais usadas por {safe_user}">
   <defs>
-    <linearGradient id="bgLangs" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090b" />
-      <stop offset="100%" stop-color="#0d0b14" />
-    </linearGradient>
     <clipPath id="barClip">
       <rect x="22" y="58" width="451" height="10" rx="5" />
     </clipPath>
   </defs>
 
-  <rect x="1.5" y="1.5" width="492" height="192" rx="12" fill="url(#bgLangs)" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.5" />
-  <path d="M 1.5 13.5 Q 1.5 1.5 13.5 1.5 L 481.5 1.5 Q 493.5 1.5 493.5 13.5 L 493.5 34 L 1.5 34 Z" fill="#140f24" />
-  <line x1="1.5" y1="34" x2="493.5" y2="34" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#09090b" stroke="#27272a" stroke-width="1" />
+  <path d="M 0.5 10.5 Q 0.5 0.5 10.5 0.5 L 484.5 0.5 Q 494.5 0.5 494.5 10.5 L 494.5 34 L 0.5 34 Z" fill="#111113" />
+  <line x1="0.5" y1="34" x2="494.5" y2="34" stroke="#27272a" stroke-width="1" />
 
-  <circle cx="18" cy="18" r="4" fill="#ec4899" />
-  <circle cx="32" cy="18" r="4" fill="#a855f7" />
-  <circle cx="46" cy="18" r="4" fill="#3f3f46" />
-  <text x="62" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ec4899">
-    top-langs // <tspan fill="#e4e4e7">@{safe_user}</tspan>
+  <circle cx="18" cy="17.5" r="3.5" fill="#3f3f46" />
+  <circle cx="31" cy="17.5" r="3.5" fill="#3f3f46" />
+  <circle cx="44" cy="17.5" r="3.5" fill="#3f3f46" />
+  <text x="60" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1793d1">
+    top-langs // <tspan fill="#fafafa">@{safe_user}</tspan>
   </text>
 
-  <rect x="22" y="58" width="451" height="10" rx="5" fill="#18181b" />
+  <rect x="22" y="58" width="451" height="10" rx="5" fill="#111113" />
   <g clip-path="url(#barClip)">
 {segments_block}
   </g>
